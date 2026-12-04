@@ -7,7 +7,7 @@
 | C3 | 1 | 1 |
 | C4 | true | true |
 | C5 | false | false |
-| Order of D1 to D5 | YOUR GUESS HERE | D1, D2, D3, D5, D4 |
+| Order of D1 to D5 | D1, D2, D3, D5, D4 | D1, D2, D3, D5, D4 |
 
 D4 appears after D5 because the timer waits one second, but the code keeps running and shows D5 first.
 
