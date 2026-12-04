@@ -73,9 +73,9 @@ Anyone can change data in localStorage, edit the JavaScript in DevTools, or send
 | 2 | sortNumbers gave [1,10,100,9] | sort() with no compare function sorts as text | Added (a, b) => a - b |
 | 3 | isPass(50) returned false | Used > instead of >= | Changed to >= |
 | 4 | total([1, 2, 3]) returned null | The loop used <= and read past the end of the array, giving NaN | Changed <= to < |
-| 5 | ... | ... | ... |
-| 6 | ... | ... | ... |
-| 7 | ... | ... | ... |
-| 8 | ... | ... | ... |
+| 5 | average([]) crashed with "Reduce of empty array with no initial value" | reduce without a starting value fails on an empty array | Return 0 for an empty array and gave reduce a starting value of 0 |
+| 6 | removeId removed nothing and returned both records | Used = (assignment) instead of a comparison, so the test was always true | Changed to item.id !== id |
+| 7 | cheapNames returned undefined | forEach returns undefined, not a new array | Changed forEach to map |
+| 8 | withMarks changed the original record too | const copy = record only gives the same object a second name | Made a real copy with { ...record, obtained: marks } |
 | 9 | ... | ... | ... |
 | 10 | ... | ... | ... |
