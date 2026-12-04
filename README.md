@@ -1,5 +1,7 @@
 # Marks Tracker
 
+Live site: https://ridaahassan.github.io/cit331-lab5-marks-tracker/
+
 A small JavaScript application that records assessment marks.
 
 Built for CIT331 Web Technologies, Lab 5.
@@ -17,4 +19,4 @@ HTML5, CSS3 and JavaScript. No frameworks.
 
 ## Author
 
-Rida Hassan, Roll No. XXXXXXX
+Rida Hassan, Roll No. 24l-BSCS-0054
