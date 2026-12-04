@@ -21,7 +21,7 @@ function total(numbers) {
     sum += numbers[i];
   }
   return sum;
-}s
+}
 
 // Bug 5
 function average(numbers) {
