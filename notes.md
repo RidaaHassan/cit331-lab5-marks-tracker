@@ -42,3 +42,6 @@ It produced a SyntaxError, because JSON only allows double quotes.
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
 
 `JSON.stringify` turns an object or array into text, so it can be saved in localStorage. When the page loads again, `JSON.parse` turns that text back into a real object or array.
+## Sorting
+
+Without the copy, sort rearranged the real records array, so records[0].id was no longer 1; this shows that a change in the view must not change the data, which is why visibleRecords sorts a copy.
