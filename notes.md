@@ -77,5 +77,5 @@ Anyone can change data in localStorage, edit the JavaScript in DevTools, or send
 | 6 | removeId removed nothing and returned both records | Used = (assignment) instead of a comparison, so the test was always true | Changed to item.id !== id |
 | 7 | cheapNames returned undefined | forEach returns undefined, not a new array | Changed forEach to map |
 | 8 | withMarks changed the original record too | const copy = record only gives the same object a second name | Made a real copy with { ...record, obtained: marks } |
-| 9 | ... | ... | ... |
-| 10 | ... | ... | ... |
+| 9 | parseOrEmpty("not json") crashed with "Unexpected token" | JSON.parse throws on invalid text and nothing caught the error | Wrapped it in try/catch and returned [] |
+| 10 | isCourseCode("CIT3315") returned true | The regex had no ^ and $ anchors, so it matched inside a longer text | Added ^ and $ to the pattern |
