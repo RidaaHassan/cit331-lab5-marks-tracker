@@ -50,3 +50,17 @@ Without the copy, sort rearranged the real records array, so records[0].id was n
 ## Validation
 
 Without the ^ and $ anchors the pattern only has to match somewhere inside the text, so a bad value like 123CIT331 passes; the anchors make the whole value match the pattern from start to end.
+
+## Storage and security
+
+1. Why did the hostile record not appear?
+
+When the page loads, loadRecords checks every stored record with isValidRecord, which uses the same validators as the form. The course value with the img tag does not match the course pattern, so that record was thrown away and only the valid CIT331 record was shown.
+
+2. Which two defences protected you?
+
+First, validating the data when it is loaded from localStorage, so bad records are filtered out. Second, using textContent when drawing the table, so even text that looks like HTML is shown as plain text and never runs as code.
+
+3. Why is validating on the client alone never enough?
+
+Anyone can change data in localStorage, edit the JavaScript in DevTools, or send requests without using the page at all, so client checks can be bypassed. A server must check the data again; client validation is only there to help the user.
