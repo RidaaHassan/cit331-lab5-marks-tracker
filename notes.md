@@ -2,9 +2,10 @@
 
 | Line | My prediction | Actual |
 |------|---------------|--------|
-| C1 | ... | ... |
-| C2 | ... | ... |
-| C3 | ... | ... |
-| C4 | ... | ... |
-| C5 | ... | ... |
-| Order of D1 to D5 | ... | ... |
+| C1 | 101 | 101 |
+| C2 | 102 | 102 |
+| C3 | 1 | 1 |
+| C4 | true | true |
+| C5 | false | false |
+| Order of D1 to D5 | MY_D_PREDICTION | D1, D2, D3, D5, D4 |
+D4 appears after D5 because the timer waits one second, but the code keeps running and shows D5 first.
