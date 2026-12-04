@@ -64,3 +64,18 @@ First, validating the data when it is loaded from localStorage, so bad records a
 3. Why is validating on the client alone never enough?
 
 Anyone can change data in localStorage, edit the JavaScript in DevTools, or send requests without using the page at all, so client checks can be bypassed. A server must check the data again; client validation is only there to help the user.
+
+## Bug log (Task 7)
+
+| # | Symptom (what I saw) | Cause | Fix |
+|---|----------------------|-------|-----|
+| 1 | double(4) returned undefined instead of 8 | The arrow function had curly braces but no return | Removed the braces so it returns n * 2 |
+| 2 | sortNumbers gave [1,10,100,9] | sort() with no compare function sorts as text | Added (a, b) => a - b |
+| 3 | isPass(50) returned false | Used > instead of >= | Changed to >= |
+| 4 | total([1, 2, 3]) returned null | The loop used <= and read past the end of the array, giving NaN | Changed <= to < |
+| 5 | ... | ... | ... |
+| 6 | ... | ... | ... |
+| 7 | ... | ... | ... |
+| 8 | ... | ... | ... |
+| 9 | ... | ... | ... |
+| 10 | ... | ... | ... |
